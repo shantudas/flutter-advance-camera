@@ -1,0 +1,12 @@
+targets:
+  $default:
+    builders:
+      injectable_generator:injectable_builder:
+        enabled: true
+        options:
+          auto_register: true
+          # Register external dependencies manually
+      injectable_generator:injectable_config_builder:
+        enabled: true
+      hive_generator:
+        enabled: true
